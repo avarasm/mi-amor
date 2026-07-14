@@ -1,0 +1,1 @@
+Coloca aquí tus fotos y una canción llamada musica.mp3 en esta carpeta.
